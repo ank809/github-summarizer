@@ -1,0 +1,14 @@
+# Shallow clones of the repositories being read (re-downloaded on demand)
+repos/
+
+# Secrets
+backend/.env
+
+# Atomic-write temp files
+*.tmp-*
+
+.DS_Store
+
+# Notes and saved chats generated at runtime (local data)
+memory/*
+!memory/.gitkeep
